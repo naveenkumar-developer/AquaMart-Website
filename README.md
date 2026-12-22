@@ -73,8 +73,13 @@ Make sure the following are installed:
 
 ### 1. Clone the Repository
 
+### FRONTEND 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/naveenkumar-developer/AquaMart-Website.git
+```
+### BACKEND 
+```bash
+git clone https://github.com/naveenkumar-developer/AquaMart-Backend.git
 ```
 
 
